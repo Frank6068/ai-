@@ -1,0 +1,19 @@
+# 不要上传 API Key
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 对话记录
+conversations/
+game_records/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
